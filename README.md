@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-SAMB920829HMCLNL08
+SAMB920829HMCLNL08
